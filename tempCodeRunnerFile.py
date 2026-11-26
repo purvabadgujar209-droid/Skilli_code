@@ -1,2 +1,1 @@
-except MyAgeError as e:
-#     print("Error",e)
+t1.join()
