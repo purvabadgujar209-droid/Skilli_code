@@ -2,6 +2,7 @@ class Node:
     def __init__(self,data):
         self.data=data
         self.next=None
+        
 class Stack:
     def __init__(self):
         self.top=None
@@ -11,22 +12,43 @@ class Stack:
         new_node.next=self.top
         self.top=new_node
     def pop(self):
-        temp=self.top
-        print("Poped",temp.data)
-        self.top=self.top.next
+        if self.isempty():
+            print("stack is empty")
+        else:
+            temp=self.top
+            print("poped",temp.data)
+            self.top=self.top.next
+            temp=None
     def reverse(self):
         temp=self.top
-        print("stack")
         while temp:
             st1.push(Node(temp.data))
             temp=temp.next
+            
     def print(self):
         temp=self.top
-        print("Stack")
+        print("Stack elements")
         while temp:
             print(temp.data)
             temp=temp.next
+            
+s=Stack()
+st1=Stack()
+s.push(Node(20))
+s.push(Node(40))
+s.push(Node(60))
+s.push(Node(80))
+s.print()
+s.pop()
+s.pop()
+s.print()
+s.reverse()
+st1.print()
         
+            
+                    
+        
+            
             
     
         
