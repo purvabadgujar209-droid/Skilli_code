@@ -1,8 +1,3 @@
-Q=Queue()
-Q.enqueue("A")
-Q.enqueue("B")
-Q.enqueue("C")
-Q.enqueue("D")
-print("\nEnqqueu")
-Q.dequeue()
-print("\nDequeueu")
+     self.__name=name
+            self.__roll =roll
+            self.__marks=marks
