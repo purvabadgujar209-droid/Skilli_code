@@ -1,1 +1,2 @@
- super().show()
+s.reverse()
+s1.print()
