@@ -25,7 +25,7 @@ def merge(left,right):
         j=j+1
         
     return result
-arr = list(map(int, input("Enter elements: ").split()))12 34 56 
+arr = list(map(int, input("Enter elements: ").split()))
 
 print("Original array:", arr)
 

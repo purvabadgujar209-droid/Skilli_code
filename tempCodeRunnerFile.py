@@ -1,1 +1,1 @@
-arr=[28, 17, 44, 5, 10, 81, 11]
+    # prev.text=temp.next
